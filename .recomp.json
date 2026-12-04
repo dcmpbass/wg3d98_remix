@@ -1,0 +1,15 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Wayne Gretzky's 3D Hockey '98",
+  "system": "N64",
+  "type": "decomp",
+  "status": "paused",
+  "project": "wg3d98_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "NW8E",
+    "revision": "0"
+  },
+  "notes": "Matching progress is 20.99% bytes · 774/1,603 functions as of December 3, 2026. Work on the listed target is paused. Splat is the planned export layout."
+}
